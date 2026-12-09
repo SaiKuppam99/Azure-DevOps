@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "v1.0",
+  "released_at": "2026-12-09",
+  "summary": {
+    "title": "New Threat Model",
+    "owner": "Sai Kuppam",
+    "description": "First trail ",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 1,
+    "reviewer": "Sai Kuppam",
+    "threatTop": 0
+  }
+}
